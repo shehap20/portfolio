@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#1E2025"/>
+  <path d="M0 100H800M0 200H800M0 300H800M0 400H800M160 0V500M320 0V500M480 0V500M640 0V500" stroke="#2A2C31" stroke-width="1"/>
+  <!-- Coilover damper schematic -->
+  <rect x="200" y="230" width="400" height="40" rx="6" fill="#2A2C31" stroke="#8A8F98" stroke-width="2"/>
+  <path d="M270 205 L295 295 L320 205 L345 295 L370 205 L395 295 L420 205 L445 295 L470 205 L495 295 L520 205" stroke="#E11D2E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="250" r="18" fill="#2A2C31" stroke="#D7D9DE" stroke-width="3"/>
+  <circle cx="620" cy="250" r="18" fill="#2A2C31" stroke="#D7D9DE" stroke-width="3"/>
+  <text x="40" y="460" fill="#8A8F98" font-family="monospace" font-size="16">CAD PREVIEW // COILOVER DAMPER</text>
+</svg>

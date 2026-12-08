@@ -1,0 +1,163 @@
+{
+  "metadata": {
+    "title": "شهاب الدين حسين — طالب هندسة أوتوترونكس | مصمم SolidWorks",
+    "description": "معرض أعمال شهاب الدين حسين: تصميمات SolidWorks ثلاثية الأبعاد وأجزاء التعليق والتوجيه لسيارات Formula Student."
+  },
+  "nav": {
+    "brand": "SHEHAP.ENG",
+    "brandSub": "أوتوترونكس // CAD",
+    "home": "الرئيسية",
+    "about": "نبذة عني",
+    "services": "ما أقدمه",
+    "projects": "المشاريع",
+    "tools": "الأدوات",
+    "contact": "تواصل معي",
+    "styleguide": "دليل التصميم",
+    "toggleTheme": "تبديل المظهر",
+    "switchLanguage": "تغيير اللغة",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "skipToContent": "التخطي إلى المحتوى الرئيسي"
+  },
+  "footer": {
+    "tagline": "طالب أوتوترونكس بالمعهد التكنولوجي العالي (HIT) · فريق HIT للسباقات.",
+    "navigation": "التنقل",
+    "connect": "التواصل",
+    "status": "متاح للمشاريع الهندسية",
+    "copyright": "جميع الحقوق محفوظة.",
+    "builtWith": "Next.js · TypeScript · Tailwind CSS"
+  },
+  "hero": {
+    "name": "شهاب الدين حسين",
+    "title": "طالب هندسة أوتوترونكس | مصمم SolidWorks",
+    "viewProjects": "استعراض المشاريع",
+    "contactMe": "تواصل معي",
+    "downloadCv": "تحميل السيرة الذاتية",
+    "photoAlt": "صورة شهاب الدين حسين"
+  },
+  "about": {
+    "eyebrow": "01 // نبذة عني",
+    "title": "الخلفية والتخصص",
+    "subtitle": "طالب سنة أولى أوتوترونكس بالمعهد التكنولوجي العالي (HIT) بالقاهرة، أصمم أجزاء التعليق والتوجيه لفريق HIT للسباقات (Formula Student UK).",
+    "eduLabel": "التعليم",
+    "eduTitle": "المعهد التكنولوجي العالي (HIT)",
+    "eduMeta": "بكالوريوس هندسة الأوتوترونكس · القاهرة، مصر · الفرقة الأولى",
+    "teamLabel": "فريق السباقات",
+    "teamTitle": "فريق HIT للسباقات — Formula Student UK",
+    "teamMeta": "تصميم ونمذجة أجزاء التعليق والتوجيه",
+    "stat1Value": "05",
+    "stat1Label": "نماذج CAD أولية",
+    "stat2Value": "HIT",
+    "stat2Label": "فريق السباقات",
+    "stat3Value": "FSUK",
+    "stat3Label": "فئة المسابقة"
+  },
+  "services": {
+    "eyebrow": "02 // ما أقدمه",
+    "title": "المجالات الأساسية",
+    "subtitle": "سير عمل هندسي دقيق لتصميم التجميعات الفرعية لسيارات السباق.",
+    "card1Title": "النمذجة ثلاثية الأبعاد",
+    "card1Desc": "تصميم قطع بارامترية على SolidWorks قابلة للتعديل والتصنيع.",
+    "card2Title": "التعليق والتوجيه",
+    "card2Desc": "نماذج أولية لأذرع التعليق وحامل العجلة والوصلات والدعامات.",
+    "card3Title": "الرسومات الهندسية",
+    "card3Desc": "لوحات 2D قياسية تتضمن التفاوتات وجداول المواد (BOM).",
+    "card4Title": "أتمتة VBA",
+    "card4Desc": "برمجة ماكرو SolidWorks لتسريع التصدير وتحديث الخصائص."
+  },
+  "projects": {
+    "eyebrow": "03 // المشاريع",
+    "title": "نماذج CAD الأولية",
+    "subtitle": "أجزاء التعليق والتوجيه والدعامات المصممة على SolidWorks.",
+    "note": "تصميمات أولية. النماذج متاحة عند الطلب.",
+    "viewDetails": "عرض التفاصيل",
+    "backToProjects": "العودة للمشاريع",
+    "galleryLabel": "معرض الصور",
+    "summaryLabel": "ملخص التصميم",
+    "toolsLabel": "الأدوات المستخدمة",
+    "specsLabel": "المواصفات الأساسية",
+    "requestModel": "طلب ملفات CAD",
+    "viewerLabel": "عارض ثلاثي الأبعاد",
+    "viewerEmpty": "لم يتم إرفاق نموذج ثلاثي الأبعاد تفاعلي لهذا المشروع بعد.",
+    "empty": "لا توجد مشاريع منشورة بعد."
+  },
+  "tools": {
+    "eyebrow": "04 // الأدوات",
+    "title": "الأدوات الهندسية",
+    "subtitle": "البرمجيات والأدوات المستخدمة في التصميم الميكانيكي والأوتوترونكس.",
+    "empty": "لم يتم إضافة أدوات بعد."
+  },
+  "contact": {
+    "eyebrow": "05 // تواصل معي",
+    "title": "تواصل مباشر",
+    "subtitle": "للتعاون في مشاريع CAD أو التدريب أو استفسارات Formula Student.",
+    "nameLabel": "الاسم",
+    "namePlaceholder": "اسمك",
+    "emailLabel": "البريد الإلكتروني",
+    "emailPlaceholder": "you@example.com",
+    "subjectLabel": "الموضوع",
+    "subjectPlaceholder": "عنوان الرسالة",
+    "messageLabel": "الرسالة",
+    "messagePlaceholder": "رسالة مختصرة...",
+    "submit": "إرسال الرسالة",
+    "sending": "جاري الإرسال...",
+    "success": "تم إرسال رسالتك بنجاح. سأتواصل معك قريباً.",
+    "errorRequired": "يرجى ملء جميع الحقول.",
+    "errorEmail": "يرجى إدخال بريد إلكتروني صحيح.",
+    "errorRateLimit": "تم إرسال عدد كبير من الرسائل. يرجى المحاولة بعد ساعة.",
+    "errorServer": "تعذر إرسال الرسالة. يرجى المحاولة لاحقاً أو عبر البريد مباشرة.",
+    "directTitle": "قنوات التواصل",
+    "emailTitle": "البريد الإلكتروني",
+    "whatsappTitle": "واتساب",
+    "linkedinTitle": "لينكدإن",
+    "githubTitle": "جيت هب"
+  },
+  "errors": {
+    "notFoundTitle": "الصفحة غير موجودة",
+    "notFoundDesc": "تعذر العثور على الصفحة أو نموذج CAD المطلوب.",
+    "serverErrorTitle": "حدث خطأ غير متوقع",
+    "serverErrorDesc": "حدثت مشكلة أثناء تحميل هذه الصفحة. يرجى المحاولة مرة أخرى.",
+    "tryAgain": "إعادة المحاولة",
+    "backHome": "العودة للرئيسية"
+  },
+  "styleguide": {
+    "eyebrow": "SYS.01 // نظام التصميم",
+    "title": "دليل الواجهة الهندسية",
+    "subtitle": "خلفيات فحمية داكنة، تدرجات رمادية تقنية، واستخدام متوازن للأحمر الهندسي.",
+    "colors": {
+      "eyebrow": "01 // الألوان",
+      "title": "رموز الألوان",
+      "subtitle": "الرمادي للهيكل الأساسي، والأحمر (#E11D2E) للتمييز فقط."
+    },
+    "typography": {
+      "eyebrow": "02 // الخطوط",
+      "title": "Inter و JetBrains Mono",
+      "subtitle": "خط Inter للإنجليزية وIBM Plex Sans Arabic للعربية وJetBrains Mono للمواصفات."
+    },
+    "buttons": {
+      "eyebrow": "03 // التحكم",
+      "title": "الأزرار",
+      "subtitle": "أربعة أنماط وثلاثة أحجام مع وضوح التركيز."
+    },
+    "badges": {
+      "eyebrow": "04 // الشارات",
+      "title": "الشارات التقنية",
+      "subtitle": "تسميات أحادية المسافة للأدوات والتصنيفات والحالات."
+    },
+    "cards": {
+      "eyebrow": "05 // البطاقات",
+      "title": "البطاقات الهندسية",
+      "subtitle": "حدود 1px مع علامات زوايا CAD وتوهج خفيف عند التمرير."
+    },
+    "headings": {
+      "eyebrow": "06 // العناوين",
+      "title": "عناوين الأقسام",
+      "subtitle": "محاذاة جانبية ووسطية متناسقة."
+    },
+    "blueprint": {
+      "eyebrow": "07 // الهوية",
+      "title": "شبكة الرسم الهندسي",
+      "subtitle": "خطوط شبكة هندسية دقيقة للخلفيات."
+    }
+  }
+}

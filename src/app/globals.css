@@ -1,26 +1,110 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-primary: #f5f6f8;
+  --bg-surface: #ffffff;
+  --bg-elevated: #eceef2;
+  --border-subtle: #d8dce3;
+  --text-muted: #5e6470;
+  --text-body: #2d3139;
+  --text-heading: #0f1012;
+  --accent-red: #e11d2e;
+  --accent-red-hover: #be1222;
+  --accent-red-glow: rgba(225, 29, 46, 0.12);
+  --grid-line: rgba(15, 16, 18, 0.045);
+  --grid-line-strong: rgba(15, 16, 18, 0.08);
+}
+
+.dark {
+  --bg-primary: #0f1012;
+  --bg-surface: #17181b;
+  --bg-elevated: #1e2025;
+  --border-subtle: #2a2c31;
+  --text-muted: #8a8f98;
+  --text-body: #d7d9de;
+  --text-heading: #ffffff;
+  --accent-red: #e11d2e;
+  --accent-red-hover: #c81625;
+  --accent-red-glow: rgba(225, 29, 46, 0.18);
+  --grid-line: rgba(255, 255, 255, 0.035);
+  --grid-line-strong: rgba(255, 255, 255, 0.075);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-border-subtle: var(--border-subtle);
+  --color-text-muted: var(--text-muted);
+  --color-text-body: var(--text-body);
+  --color-text-heading: var(--text-heading);
+  --color-accent: var(--accent-red);
+  --color-accent-hover: var(--accent-red-hover);
+
+  --font-sans: var(--font-inter), var(--font-arabic), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-body);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--accent-red);
+  color: #ffffff;
+}
+
+/* Subtle engineering blueprint grid motifs */
+.bg-blueprint-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.bg-blueprint-grid-fine {
+  background-image:
+    linear-gradient(to right, var(--grid-line-strong) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line-strong) 1px, transparent 1px),
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size:
+    96px 96px,
+    96px 96px,
+    24px 24px,
+    24px 24px;
+}
+
+/* Subtle red glow on hover for engineering cards */
+.hover-red-glow {
+  transition:
+    border-color 200ms ease,
+    box-shadow 200ms ease,
+    transform 200ms ease;
+}
+
+.hover-red-glow:hover {
+  border-color: rgba(225, 29, 46, 0.45);
+  box-shadow: 0 0 28px -8px var(--accent-red-glow);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hover-red-glow,
+  .hover-red-glow:hover {
+    transition: none;
+    transform: none;
+  }
 }

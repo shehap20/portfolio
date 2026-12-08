@@ -1,0 +1,163 @@
+{
+  "metadata": {
+    "title": "Shehap El-Din Hussein — Autotronics Student | SolidWorks Designer",
+    "description": "Engineering portfolio of Shehap El-Din Hussein: SolidWorks 3D CAD, Formula Student suspension & steering prototypes."
+  },
+  "nav": {
+    "brand": "SHEHAP.ENG",
+    "brandSub": "AUTOTRONICS // CAD",
+    "home": "Home",
+    "about": "About",
+    "services": "What I Do",
+    "projects": "Projects",
+    "tools": "Tools",
+    "contact": "Contact",
+    "styleguide": "Styleguide",
+    "toggleTheme": "Toggle color theme",
+    "switchLanguage": "Switch language",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "skipToContent": "Skip to main content"
+  },
+  "footer": {
+    "tagline": "First-year Autotronics Student at HIT · HIT Racing Team (FSUK).",
+    "navigation": "Navigation",
+    "connect": "Connect",
+    "status": "AVAILABLE FOR PROJECTS",
+    "copyright": "All rights reserved.",
+    "builtWith": "Next.js · TypeScript · Tailwind CSS"
+  },
+  "hero": {
+    "name": "Shehap El-Din Hussein",
+    "title": "Autotronics Student | SolidWorks Designer",
+    "viewProjects": "View Projects",
+    "contactMe": "Contact",
+    "downloadCv": "Download CV",
+    "photoAlt": "Portrait of Shehap El-Din Hussein"
+  },
+  "about": {
+    "eyebrow": "01 // ABOUT",
+    "title": "Background & Focus",
+    "subtitle": "First-year Autotronics student at HIT, Cairo, designing suspension and steering CAD parts for the HIT Racing Team (Formula Student UK).",
+    "eduLabel": "Education",
+    "eduTitle": "Higher Institute of Technology (HIT)",
+    "eduMeta": "B.Sc. Autotronics Engineering · Cairo, Egypt · Year 1",
+    "teamLabel": "Racing Team",
+    "teamTitle": "HIT Racing Team — Formula Student UK",
+    "teamMeta": "Suspension & Steering CAD Prototyping",
+    "stat1Value": "05",
+    "stat1Label": "CAD Prototypes",
+    "stat2Value": "HIT",
+    "stat2Label": "Racing Team",
+    "stat3Value": "FSUK",
+    "stat3Label": "Target Class"
+  },
+  "services": {
+    "eyebrow": "02 // WHAT I DO",
+    "title": "Core Capabilities",
+    "subtitle": "Focused mechanical CAD workflows for Formula Student sub-assemblies.",
+    "card1Title": "3D Modeling",
+    "card1Desc": "Parametric SolidWorks parts built for clean iteration and manufacturability.",
+    "card2Title": "Suspension & Steering",
+    "card2Desc": "Prototype wishbones, uprights, linkages, and mounting brackets.",
+    "card3Title": "Technical Drawings",
+    "card3Desc": "2D engineering sheets with tolerances, hole callouts, and BOMs.",
+    "card4Title": "VBA Automation",
+    "card4Desc": "SolidWorks macros to automate repetitive exports and part properties."
+  },
+  "projects": {
+    "eyebrow": "03 // PROJECTS",
+    "title": "CAD Prototypes",
+    "subtitle": "Suspension, steering, and bracket components modeled in SolidWorks.",
+    "note": "Prototype designs. Models available on request.",
+    "viewDetails": "View Details",
+    "backToProjects": "Back to Projects",
+    "galleryLabel": "CAD Gallery",
+    "summaryLabel": "Summary",
+    "toolsLabel": "Tools Used",
+    "specsLabel": "Key Specifications",
+    "requestModel": "Request CAD Files",
+    "viewerLabel": "3D Model Viewer",
+    "viewerEmpty": "Interactive 3D model is not attached for this prototype yet.",
+    "empty": "No published projects found yet."
+  },
+  "tools": {
+    "eyebrow": "04 // TOOLS",
+    "title": "Engineering Stack",
+    "subtitle": "Software and hardware tools used across CAD and autotronics coursework.",
+    "empty": "No tools configured yet."
+  },
+  "contact": {
+    "eyebrow": "05 // CONTACT",
+    "title": "Get in Touch",
+    "subtitle": "Reach out for CAD collaboration, internships, or Formula Student inquiries.",
+    "nameLabel": "Name",
+    "namePlaceholder": "Your name",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "subjectLabel": "Subject",
+    "subjectPlaceholder": "Project or inquiry",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Brief message...",
+    "submit": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully. I will get back to you soon.",
+    "errorRequired": "Please fill in all fields.",
+    "errorEmail": "Please enter a valid email address.",
+    "errorRateLimit": "Too many messages sent. Please try again in an hour.",
+    "errorServer": "Could not send message. Please try again or use email directly.",
+    "directTitle": "Direct Channels",
+    "emailTitle": "Email",
+    "whatsappTitle": "WhatsApp",
+    "linkedinTitle": "LinkedIn",
+    "githubTitle": "GitHub"
+  },
+  "errors": {
+    "notFoundTitle": "Page Not Found",
+    "notFoundDesc": "The requested engineering page or CAD prototype could not be found.",
+    "serverErrorTitle": "Something Went Wrong",
+    "serverErrorDesc": "An unexpected error occurred while loading this page. Please try again.",
+    "tryAgain": "Try Again",
+    "backHome": "Back to Home"
+  },
+  "styleguide": {
+    "eyebrow": "SYS.01 // DESIGN SYSTEM",
+    "title": "Engineering UI Styleguide",
+    "subtitle": "Dark-first charcoal surfaces, technical grey hierarchy, and signal-red accents.",
+    "colors": {
+      "eyebrow": "01 // PALETTE",
+      "title": "Color Tokens",
+      "subtitle": "Grey does the heavy lifting; #E11D2E is reserved for key accents."
+    },
+    "typography": {
+      "eyebrow": "02 // TYPOGRAPHY",
+      "title": "Inter & JetBrains Mono",
+      "subtitle": "Inter for clean UI, IBM Plex Sans Arabic for RTL, JetBrains Mono for specs."
+    },
+    "buttons": {
+      "eyebrow": "03 // CONTROLS",
+      "title": "Buttons",
+      "subtitle": "Four variants and three sizes with accessible focus rings."
+    },
+    "badges": {
+      "eyebrow": "04 // TAGS",
+      "title": "Technical Badges",
+      "subtitle": "Monospace labels for tools, categories, and status."
+    },
+    "cards": {
+      "eyebrow": "05 // SURFACES",
+      "title": "Engineering Cards",
+      "subtitle": "1px borders with optional CAD corner ticks and hover glow."
+    },
+    "headings": {
+      "eyebrow": "06 // HEADERS",
+      "title": "Section Headings",
+      "subtitle": "Left-aligned and centered heading compositions."
+    },
+    "blueprint": {
+      "eyebrow": "07 // MOTIF",
+      "title": "Blueprint Grid",
+      "subtitle": "Subtle drafting-board grid lines for engineering context."
+    }
+  }
+}

@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Shehap El-Din Hussein — Engineering Portfolio
 
-## Getting Started
+Bilingual (English / Arabic RTL) engineering portfolio for **Shehap El-Din Hussein** (Autotronics Student & SolidWorks Designer, HIT Racing Team — Formula Student UK), featuring a Supabase-backed CMS, interactive 3D `.glb` model viewer, and contact workflow.
 
-First, run the development server:
+## Tech Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Framework**: Next.js 16 (App Router, Turbopack), React 19, TypeScript
+- **Styling & Motion**: Tailwind CSS v4, Framer Motion (`prefers-reduced-motion` aware)
+- **i18n**: `next-intl` (`en` LTR & `ar` RTL)
+- **Backend**: Supabase (Postgres, Auth, Storage, RLS)
+- **Email & Analytics**: Resend, Vercel Analytics, Vercel Speed Insights
+
+## Folder Structure
+
+```text
+src/
+  app/
+    [locale]/           # Public EN/AR pages, OG image, loading, error, not-found
+    admin/              # Protected admin dashboard (/admin, /admin/login)
+    actions/            # Server Actions (admin CRUD, contact form)
+    robots.ts           # robots.txt
+    sitemap.ts          # sitemap.xml
+  components/           # UI primitives, layout, motion, sections, project gallery
+  i18n/                 # next-intl routing & request config
+  lib/                  # Supabase clients, auth guard, queries, SEO helpers
+  messages/             # en.json & ar.json translations
+  types/                # Strict Supabase Database types
+supabase/
+  migrations/           # SQL schema & RLS policies (run in order)
+  seed.sql              # Idempotent initial seed data
+docs/
+  DEPLOYMENT.md         # Vercel + Supabase deployment & env checklist
+  ADMIN-GUIDE.md        # How to manage projects, tools, messages, settings
+  QA-CHECKLIST.md       # Pre-launch verification checklist
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Setup from Scratch
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Install dependencies**:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```powershell
+pnpm install
+```
 
-## Learn More
+2. **Configure environment variables** (copy `.env.example` to `.env.local` and fill in your Supabase & site values):
 
-To learn more about Next.js, take a look at the following resources:
+```powershell
+Copy-Item .env.example .env.local
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. **Initialize Supabase**:
+   - In your Supabase SQL Editor, run the SQL files in `supabase/migrations/` in filename order.
+   - Then run `supabase/seed.sql` (safe to re-run; idempotent).
+   - Create an admin user in **Supabase Auth → Users** and insert their `id` into `public.admin_users`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4. **Start the development server**:
 
-## Deploy on Vercel
+```powershell
+pnpm dev
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Scripts
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Command | Description |
+| --- | --- |
+| `pnpm dev` | Start local development server |
+| `pnpm build` | Create production build |
+| `pnpm start` | Start production server |
+| `pnpm lint` | Run ESLint |
+
+## Documentation
+
+- [Deployment Guide](docs/DEPLOYMENT.md)
+- [Admin Guide](docs/ADMIN-GUIDE.md)
+- [Final QA Checklist](docs/QA-CHECKLIST.md)
