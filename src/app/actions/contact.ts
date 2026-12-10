@@ -21,6 +21,25 @@ export type ContactActionResult =
 const RATE_LIMIT_MAX = 3;
 const RATE_LIMIT_WINDOW_MS = 60 * 60 * 1000; // 1 hour
 
+function logError(context: string, error: unknown) {
+  const fields =
+    typeof error === "object" && error !== null
+      ? (error as Record<string, unknown>)
+      : {};
+
+  console.error(
+    context,
+    typeof fields.message === "string"
+      ? fields.message
+      : error instanceof Error
+        ? error.message
+        : undefined,
+    typeof fields.code === "string" ? fields.code : undefined,
+    typeof fields.details === "string" ? fields.details : undefined,
+    typeof fields.hint === "string" ? fields.hint : undefined
+  );
+}
+
 async function getClientIpHash(): Promise<string> {
   const hdrs = await headers();
   const forwarded = hdrs.get("x-forwarded-for");
@@ -56,7 +75,13 @@ export async function submitContactMessage(
       .gte("created_at", windowStart);
 
     if (countError) {
-      console.error("[contact] rate limit check error:", countError.message);
+      console.error(
+        "[contact] rate limit check error:",
+        countError.message,
+        countError.code,
+        countError.details,
+        countError.hint
+      );
       return { ok: false, code: "server" };
     }
 
@@ -70,7 +95,13 @@ export async function submitContactMessage(
       .insert({ ip_hash: ipHash, action: "contact" });
 
     if (rlInsertError) {
-      console.error("[contact] rate limit insert error:", rlInsertError.message);
+      console.error(
+        "[contact] rate limit insert error:",
+        rlInsertError.message,
+        rlInsertError.code,
+        rlInsertError.details,
+        rlInsertError.hint
+      );
     }
 
     const { error: msgError } = await supabase.from("messages").insert({
@@ -81,7 +112,13 @@ export async function submitContactMessage(
     });
 
     if (msgError) {
-      console.error("[contact] message insert error:", msgError.message);
+      console.error(
+        "[contact] message insert error:",
+        msgError.message,
+        msgError.code,
+        msgError.details,
+        msgError.hint
+      );
       return { ok: false, code: "server" };
     }
 
@@ -104,13 +141,13 @@ export async function submitContactMessage(
         });
       } catch (emailErr) {
         // Non-fatal: message is already saved in Supabase
-        console.error("[contact] Resend notification failed:", emailErr);
+        logError("[contact] Resend notification failed:", emailErr);
       }
     }
 
     return { ok: true };
   } catch (err) {
-    console.error("[contact] submitContactMessage exception:", err);
+    logError("[contact] submitContactMessage exception:", err);
     return { ok: false, code: "server" };
   }
 }
